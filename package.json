@@ -1,0 +1,23 @@
+{
+  "name": "c",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pablobena0409/loops-arrays#readme",
+  "bugs": {
+    "url": "https://github.com/pablobena0409/loops-arrays/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablobena0409/loops-arrays.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "repeatString.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
